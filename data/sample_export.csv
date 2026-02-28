@@ -1,0 +1,11 @@
+interview__id,region,urban_rural,province,headquarters,supervisor,team,interviewer,ea_code,total_income,total_expenditure,food_expenditure,non_food_expenditure
+1,North,Urban,Eastern,HQ Central,Sup A,Team 1,Inv 1,EA001,125000,98000,52000,46000
+2,South,Rural,Central,HQ Regional,Sup B,Team 2,Inv 2,EA002,78000,82000,48000,34000
+3,East,Urban,Western,HQ Central,Sup A,Team 1,Inv 3,EA003,210000,185000,62000,123000
+4,West,Rural,Northern,HQ Regional,Sup C,Team 3,Inv 4,EA004,45000,48000,32000,16000
+5,North,Rural,Southern,HQ Central,Sup B,Team 2,Inv 5,EA005,92000,88000,44000,44000
+6,South,Urban,Eastern,HQ Regional,Sup D,Team 4,Inv 1,EA006,165000,152000,58000,94000
+7,East,Rural,Central,HQ Central,Sup C,Team 3,Inv 6,EA007,68000,71000,39000,32000
+8,West,Urban,Western,HQ Regional,Sup E,Team 5,Inv 7,EA008,189000,172000,55000,117000
+9,North,Urban,Northern,HQ Central,Sup A,Team 1,Inv 8,EA001,142000,128000,51000,77000
+10,South,Rural,Southern,HQ Regional,Sup B,Team 2,Inv 2,EA002,55000,58000,35000,23000
